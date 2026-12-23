@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <meta
+  name="description"
+  content="A portfolio sharing my projects, skills, and journey learning frontend development."
+>
+  <style>
+    header h1 {
+  color: #7cf5d2;
+  font-size: 2.8rem;
+  margin-bottom: 8px;
+}
+section + section {
+  margin-top: 32px;
+}
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+    section h2 {
+  color: #7cf5d2;
+  border-bottom: 1px solid #36534a;
+  padding-bottom: 8px;
+}
+footer {
+  margin-top: 40px;
+  padding: 20px 0;
+  border-top: 1px solid #36534a;
+  color: #b8c7c0;
+  font-size: 0.9rem;
+}
+    a:focus-visible {
+  outline: 2px solid #7cf5d2;
+  outline-offset: 4px;
+}
+html {
+  scroll-behavior: smooth;
+}
+    body {
+      background-color: #10251f;
+      color: white;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 24px;
+
+      main,
+      header,
+      nav,
+      footer {
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    nav {
+      margin: 24px 0;
+    }
+
+    nav a {
+      color: #7cf5d2;
+      margin-right: 16px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      padding: 12px 0;
+      background-color: #10251f;
+    }
+
+    section {
+      margin: 24px 0;
+      padding: 20px;
+      border: 1px solid #36534a;
+      border-radius: 8px;
+      background-color: #173128;
+    }
+
+    article {
+      margin-top: 16px;
+      padding: 16px;
+      border-left: 3px solid #7cf5d2;
+      background-color: #1d3b31;
+    }
+
+    article h3 {
+      margin-top: 0;
+      color: #7cf5d2;
+    }
+
+    article {
+      margin-top: 16px;
+      padding: 16px;
+      border-left: 3px solid #7cf5d2;
+      background-color: #1d3b31;
+    }
+
+    article h3 {
+      margin-top: 0;
+      color: #7cf5d2;
+    }
+
+    #skills ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 0;
+      list-style: none;
+    }
+
+    #skills li {
+      padding: 8px 12px;
+      border: 1px solid #36534a;
+      border-radius: 20px;
+      color: #7cf5d2;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <header id="top">TOP</header>
+    <h1>Omale Emmanuel</h1>
+    <p>Website Developer</p>
+    <p>I’m learning to build useful and accessible websites.</p>
+    <p>Open to learning projects and collaboration.</p>
+  </header>
+  <nav>
+    <nav aria-label="Main navigation"></nav>
+    <a href="#profile">Profile</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="#top">Top</a>
+    <a href="#learning">Learning</a>
+  </nav>
+  <main>
+    <section id="profile">
+  <h2>Profile</h2>
+  <p>
+    I’m a curious website developer learning to create clear,
+    useful, and accessible websites.
+  </p>
+  <a href="#profile">Profile</a>
+</section>
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I’m learning website development and enjoy creating clear,
+        helpful web pages. I’m practising HTML one step at a time.
+      </p>
+      <p>
+        <a href="resume.pdf" download>Download my résumé</a>
+      </p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article>
+        <h3>My first webpage</h3>
+        <p>A simple page I’m building while learning HTML.</p>
+      </article>
+
+      <article>
+        <h3>Study notes page</h3>
+        <p>A practice project for organizing notes and useful links.</p>
+      </article>
+    </section>
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article>
+        <h3>website Development Learner</h3>
+        <p><strong>Personal learning · 2026–present</strong></p>
+        <p>
+          Practising HTML and CSS by building small, accessible web pages.
+          Learning to organize content, style layouts, and make pages work
+          on phones.
+        </p>
+        <a href="#experience">Experience</a>
+      </article>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>Things I’m learning and practising:</p>
+
+      <ul>
+        <li>HTML — structuring web pages</li>
+        <li>CSS — styling and arranging page content</li>
+        <li>Accessibility — making pages usable for more people</li>
+        <li>Responsive design — helping pages fit different screens</li>
+      </ul>
+      <a href="#skills">Skills</a>
+    </section>
+    <section id="learning">
+  <h2>Recent Learning</h2>
+  <article>
+    <h3>Building pages with HTML and CSS</h3>
+    <p>
+      I’m practising page structure, colors, spacing, links, and layouts
+      that work on both phones and computers.
+    </p>
+  </article>
+</section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>You can reach me by email:</p>
+      <a href="mailto:hello@example.com">gabrielomale92@gmail.com</a>
+    </section>
+  </main>
+  <footer>
+    <p>Made while learning HTML · 2026</p>
+    <p>Last updated: December 2026</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+
+</html>
